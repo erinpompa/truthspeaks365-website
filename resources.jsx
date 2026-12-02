@@ -108,14 +108,15 @@ const Support = () => (
         <p style={{ fontFamily: "var(--font-body)", fontSize: 17, lineHeight: 1.55, color: "var(--fg-on-dark2)", margin: "0 0 22px", maxWidth: 640 }}>
           These tools are for everyday hard. If something feels bigger than everyday, if you're thinking about hurting yourself or you're in danger, please reach out to a trusted adult and one of these. You're worth it. You hear me?
         </p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 14 }} className="ts-grid-3">
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(2,1fr)", gap: 14 }} className="ts-split">
           {[
             { label: "988 Suicide & Crisis Lifeline", val: "Call or text 988", sub: "24/7, free & confidential" },
             { label: "Crisis Text Line", val: "Text HOME to 741741", sub: "24/7 text support" },
             { label: "Childhelp Hotline", val: "1-800-422-4453", sub: "For any young person" },
+            { label: "2NDFLOOR Youth Helpline (NJ)", val: "Call or text 888-222-2228", sub: "Ages 10-24, 24/7, free & anonymous", href: "https://www.2ndfloor.org" },
           ].map(c => (
             <div key={c.label} style={{ background: "var(--surface-dark)", border: "1px solid var(--ink-700)", borderRadius: 16, padding: "18px 20px" }}>
-              <div style={{ fontFamily: "var(--font-body)", fontWeight: 800, fontSize: 13.5, color: "var(--lime)", marginBottom: 6 }}>{c.label}</div>
+              <div style={{ fontFamily: "var(--font-body)", fontWeight: 800, fontSize: 13.5, color: "var(--lime)", marginBottom: 6 }}>{c.href ? <a href={c.href} target="_blank" rel="noopener noreferrer" style={{ color: "var(--lime)", textDecoration: "underline" }}>{c.label}</a> : c.label}</div>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 18, color: "var(--white)", letterSpacing: "-0.01em" }}>{c.val}</div>
               <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--fg-on-dark2)", marginTop: 3 }}>{c.sub}</div>
             </div>
