@@ -13,7 +13,7 @@ const AdultsHero = () => (
         Educator<br /><HL color="var(--lime)">Professional</HL><br />Development
       </h1>
       <p style={{ fontFamily: "var(--font-body)", fontSize: "clamp(18px, 2vw, 22px)", lineHeight: 1.5, color: "var(--fg-on-dark1)", maxWidth: 720, margin: "0 auto 36px", fontWeight: 600 }}>
-        Practical, immediately applicable tools that support the well-being of those who serve youth, strengthen relationships, and enhance the ability to support students academically, socially, and emotionally.
+        Professional development for schools, districts, and organizations, in New Jersey and nationwide. Practical, immediately applicable tools that support the well-being of those who serve youth, strengthen relationships, and enhance the ability to support students academically, socially, and emotionally.
       </p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>
         <Button variant="lime" size="lg" href="https://calendar.app.google/3rMyUJt4Q6iRzvzW7">Book a PD session →</Button>
