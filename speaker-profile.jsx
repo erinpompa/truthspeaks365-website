@@ -100,9 +100,20 @@ const SPEAKERS = {
   },
 };
 
+/* Old ?id= links go to each speaker's own page */
+(function () {
+  if (window.TS_SPEAKER_ID) return;
+  const p = new URLSearchParams(window.location.search);
+  const oldId = p.get("id");
+  if (oldId && SPEAKERS[oldId] && oldId !== "erin-pompa") {
+    const g = p.get("grade");
+    window.location.replace("/speakers/" + oldId + (g ? "?grade=" + encodeURIComponent(g) : ""));
+  }
+})();
+
 function App() {
   useLucide();
-  const id = new URLSearchParams(window.location.search).get("id") || "christine-conti";
+  const id = window.TS_SPEAKER_ID || new URLSearchParams(window.location.search).get("id") || "christine-conti";
   const s = SPEAKERS[id] || SPEAKERS["christine-conti"];
   const g68 = new URLSearchParams(window.location.search).get("grade") === "68";
   const themes = (g68 && s.covers68) || s.covers;
