@@ -264,7 +264,7 @@ const Footer = () => (
         <div>
           <div style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 15, textTransform: "uppercase", letterSpacing: "0.08em", color: "var(--lime)", marginBottom: 16 }}>Explore</div>
           <div style={{ display: "flex", flexDirection: "column", gap: 11 }}>
-            {NAV.flatMap(l => l.children ? l.children : [l]).map(l => (
+            {[...NAV.flatMap(l => l.children ? l.children : [l]), { label: "FAQ", href: "/faq" }].map(l => (
               <a key={l.label} href={l.href} style={{ fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 16, color: "var(--white)", textDecoration: "none", opacity: 0.85 }}>{l.label}</a>
             ))}
           </div>
@@ -282,7 +282,7 @@ const Footer = () => (
         </div>
       </div>
       <div style={{ marginTop: 44, paddingTop: 22, borderTop: "1px solid var(--ink-700)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12 }}>
-        <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--fg-on-dark2)" }}>© 2026 TruthSpeaks 365 · Women with courage. Stories with impact.</div>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--fg-on-dark2)" }}>© 2026 TruthSpeaks 365 · Women with courage. Stories with impact. · Based in Madison, New Jersey. Serving schools nationwide.</div>
         <div style={{ fontFamily: "var(--font-script)", fontWeight: 600, fontSize: 22, color: "var(--lime)" }}>you belong here.</div>
       </div>
     </div>
