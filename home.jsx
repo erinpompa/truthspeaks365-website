@@ -23,7 +23,7 @@ const Hero = () => (
         Women with courage.<br />Stories with <HL color="var(--pink)">impact.</HL>
       </h1>
       <p style={{ fontFamily: "var(--font-body)", fontSize: "clamp(20px, 2.2vw, 27px)", lineHeight: 1.4, color: "var(--white)", fontWeight: 700, maxWidth: 760, margin: "0 auto" }}>
-        Empowering young people to build resilience, lead with confidence, and make healthy, responsible choices.
+        Speakers for school assemblies and youth organizations, plus professional development for the adults who serve them. Empowering young people to build resilience, lead with confidence, and make healthy, responsible choices.
       </p>
     </div>
   </section>
@@ -150,6 +150,10 @@ const Tracks = () => (
             <TrackCard {...t} />
           </div>
         ))}
+      </div>
+      <div className="ts-reveal" style={{ marginTop: 28, background: "var(--white)", border: "2px solid var(--ink)", borderRadius: 20, padding: "22px 26px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 18, flexWrap: "wrap", boxShadow: "4px 4px 0 var(--lime)" }}>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 17, lineHeight: 1.5, color: "var(--ink)", fontWeight: 600, flex: "1 1 320px" }}>Serving adults too: professional development for schools, districts, and organizations, for everyone who serves youth.</div>
+        <Button variant="dark" size="md" href="/adults">See PD sessions →</Button>
       </div>
     </div>
   </section>
