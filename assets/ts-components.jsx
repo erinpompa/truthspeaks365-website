@@ -1,3 +1,15 @@
+/* Google Analytics (Google tag) */
+if (!window.__tsGtag) {
+  window.__tsGtag = true;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  var __gt = document.createElement('script');
+  __gt.async = true;
+  __gt.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-M5KZ62W3';
+  document.head.appendChild(__gt);
+}
+
 /* =====================================================================
    TRUTHSPEAKS 365 SHARED COMPONENTS
    Built on the Erin Pompa design system. School-facing register:
