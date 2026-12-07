@@ -18,7 +18,7 @@ const CMHero = () => (
         Character<br /><HL color="var(--sky)">Move.</HL>
       </h1>
       <p style={{ fontFamily: "var(--font-body)", fontSize: "clamp(18px, 2vw, 22px)", lineHeight: 1.5, color: "var(--fg-on-dark1)", maxWidth: 680, margin: "0 auto 36px", fontWeight: 600 }}>
-        We combine movement, mindfulness, and character development to reinforce what your school is already teaching. Students build confidence, resilience, and connection through their bodies and their minds.
+        Character Move is an SEL movement program for elementary schools. We combine movement, mindfulness, and character development to reinforce what your school is already teaching. Students build confidence, resilience, and connection through their bodies and their minds.
       </p>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 14, justifyContent: "center" }}>
         <Button variant="lime" size="lg" href="https://calendar.app.google/3rMyUJt4Q6iRzvzW7">Schedule a free call →</Button>
