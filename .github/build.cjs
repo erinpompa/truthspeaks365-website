@@ -14,7 +14,7 @@ const presets = [
 function walk(dir, rel = "") {
   for (const name of fs.readdirSync(dir)) {
     if (!rel && SKIP.has(name)) continue;
-    // match GitHub Pages: skip hidden and underscore files/folders (except CNAME-style root files)
+    // match GitHub Pages: skip hidden and underscore files and folders
     if (/^[._#~]/.test(name) && name !== ".well-known") continue;
     const abs = path.join(dir, name), r = rel ? rel + "/" + name : name;
     const st = fs.statSync(abs);
@@ -36,3 +36,9 @@ function walk(dir, rel = "") {
       if (/text\/babel|babel\.min\.js/.test(s)) throw new Error("leftover babel in " + r);
       fs.writeFileSync(dest, s);
       console.log("rewrote", r);
+    }
+  }
+}
+fs.rmSync(OUT, { recursive: true, force: true });
+walk(ROOT);
+fs.writeFileSync(path.join(OUT, ".nojekyll"), "");
