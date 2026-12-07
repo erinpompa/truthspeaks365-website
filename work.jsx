@@ -230,10 +230,10 @@ const PresenterCard = ({ name, tagline, role, color, nameColor, img, href, circl
 const G68Presenters = () => {
   const presenters = [
     { name: "Erin Pompa",       role: "Founder & Speaker",           tagline: "The shift starts here. Embrace the power of a perspective shift.",  color: "var(--lime)",   img: "/uploads/NCSL+Carousel+post.png.webp",                href: "https://erinpompa.com" },
-    { name: "Christine Conti",  role: "Fear Into Courage Speaker",   tagline: "Let's turn fear into courage and find your voice.", color: "var(--pink)",   img: "/uploads/Christine+Conti+Full+Body+Shot+1.png.webp", href: "/speaker-profile?id=christine-conti" },
-    { name: "Nicolle Gonzalez", role: "Emotions & Resilience Speaker", tagline: "Identify it. Process it. Move through it.", color: "var(--sky)", nameColor: "var(--orange)", img: "/uploads/nicolle-gonzalez.jpg", href: "/speaker-profile?id=nicolle-gonzalez" },
-    { name: "Candice Beers", role: "Mind & Body Wellness Speaker", tagline: "Breathe. Move. Come back to yourself.", color: "var(--violet)", nameColor: "var(--ink)", img: "/uploads/cc-candice.jpg", circle: true, href: "/speaker-profile?id=candice-beers" },
-    { name: "Janaïs Mia Roberts", role: "Connection & Confidence Speaker", tagline: "You are enough. No comparison needed.", color: "var(--lime)", nameColor: "var(--ink)", img: "/uploads/janais-portrait.jpg", circle: true, href: "/speaker-profile?id=janais-mia-roberts" },
+    { name: "Christine Conti",  role: "Fear Into Courage Speaker",   tagline: "Let's turn fear into courage and find your voice.", color: "var(--pink)",   img: "/uploads/Christine+Conti+Full+Body+Shot+1.png.webp", href: "/speakers/christine-conti" },
+    { name: "Nicolle Gonzalez", role: "Emotions & Resilience Speaker", tagline: "Identify it. Process it. Move through it.", color: "var(--sky)", nameColor: "var(--orange)", img: "/uploads/nicolle-gonzalez.jpg", href: "/speakers/nicolle-gonzalez" },
+    { name: "Candice Beers", role: "Mind & Body Wellness Speaker", tagline: "Breathe. Move. Come back to yourself.", color: "var(--violet)", nameColor: "var(--ink)", img: "/uploads/cc-candice.jpg", circle: true, href: "/speakers/candice-beers" },
+    { name: "Janaïs Mia Roberts", role: "Connection & Confidence Speaker", tagline: "You are enough. No comparison needed.", color: "var(--lime)", nameColor: "var(--ink)", img: "/uploads/janais-portrait.jpg", circle: true, href: "/speakers/janais-mia-roberts" },
   ];
   return (
     <div>
@@ -248,7 +248,7 @@ const G68Presenters = () => {
 const G912_PRESENTERS = [
   {
     name: "Christine Conti", role: "Fear Into Courage Speaker", tagline: "Let's turn fear into courage and find your voice.",
-    color: "var(--pink)", img: "/uploads/cc-christine.jpg", href: "/speaker-profile?id=christine-conti",
+    color: "var(--pink)", img: "/uploads/cc-christine.jpg", href: "/speakers/christine-conti",
     abstract: "Helping students turn their fear into courage and find their voice.",
     bio: "Christine is an educator, wellness advocate, and best-selling author who helps people face their fears and take courageous action. After a life-changing diagnosis, she rebuilt her life step by step and created the F It Framework: Face it. Feel it. Flip it.",
     objectives: [
@@ -262,7 +262,7 @@ const G912_PRESENTERS = [
   },
   {
     name: "Nicolle Gonzalez", role: "Emotions & Resilience Speaker", tagline: "Identify it. Process it. Move through it.",
-    color: "var(--sky)", img: "/uploads/nicolle-gonzalez.jpg", href: "/speaker-profile?id=nicolle-gonzalez",
+    color: "var(--sky)", img: "/uploads/nicolle-gonzalez.jpg", href: "/speakers/nicolle-gonzalez",
     abstract: "Helping students identify what they're feeling and giving them tools to process, manage, and regulate their emotions.",
     bio: "Nicolle is a bilingual speaker and social work student at Rutgers University. Drawing on her own lived experience and her Name It. Pause It. Say It. framework, she helps students understand the emotions they carry and find the words to talk about them. She presents in English and Spanish.",
     objectives: [
@@ -276,7 +276,7 @@ const G912_PRESENTERS = [
   },
   {
     name: "Candice Beers", role: "Mind & Body Wellness Speaker", tagline: "Breathe. Move. Come back to yourself.",
-    color: "var(--violet)", img: "/uploads/cc-candice.jpg", href: "/speaker-profile?id=candice-beers",
+    color: "var(--violet)", img: "/uploads/cc-candice.jpg", href: "/speakers/candice-beers",
     abstract: "Helping students connect with their bodies and use breath and movement to work through challenges.",
     bio: <React.Fragment>Candice became a mom at 14 and raised her son while she was still in high school. She knows what it's like to wonder where you belong and whether you're enough, and she shares how that season shaped her sense of belonging and self-worth. Today she is a yoga instructor, a licensed massage therapist, and the founder of <a href="https://www.pureskys.com" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)", fontWeight: 700, textDecoration: "underline" }}>Pure Skys Spa &amp; Yoga Studio</a>, where she creates wellness programs for adults and young people, including Girl Scouts and a mentorship program for young women. She teaches students how to connect with their bodies and use breath and movement to work through challenges, so they have something to reach for when life gets heavy.</React.Fragment>,
     objectives: [
@@ -290,7 +290,7 @@ const G912_PRESENTERS = [
   },
   {
     name: "Janaïs Mia Roberts", role: "Connection & Confidence Speaker", tagline: "You are enough. No comparison needed.",
-    color: "var(--lime)", img: "/uploads/janais-portrait.jpg", href: "/speaker-profile?id=janais-mia-roberts",
+    color: "var(--lime)", img: "/uploads/janais-portrait.jpg", href: "/speakers/janais-mia-roberts",
     abstract: "Helping students quiet comparison, find their self-worth, and build real connection.",
     bio: "Janaïs is an educator, mentor, and leadership facilitator who talks with students about comparison, the voice that says you're not good enough, and how to find your own self-worth. She believes strong groups are built on trust, and trust is built through real connection, so her sessions are hands-on and highly interactive. Through activities like Crossing the Line, Anchors & Wings, and Peeling the Onion, students share their perspectives, discover what they have in common, and see each other beyond labels and first impressions. Drawing on her background in youth mentorship, vocal coaching, and public speaking, she helps students stop measuring themselves against everyone else, find their voice, and recognize the strengths they bring. She holds a Master of Education in Educational Leadership from William Paterson University.",
     objectives: [
@@ -310,7 +310,7 @@ const G68_COVERS = {
   "Candice Beers": ["Belonging", "Self-worth", "Stress in the body", "Breathwork", "Yoga & movement", "Grounding"],
   "Janaïs Mia Roberts": ["Comparison", "Self-worth", "\"Not good enough\" self-talk", "Confidence", "Finding your voice", "Trust & connection", "Recognizing your strengths"],
 };
-const G68_PRESENTERS = G912_PRESENTERS.map(p => ({ ...p, covers: G68_COVERS[p.name] || p.covers, href: p.href + "&grade=68" }));
+const G68_PRESENTERS = G912_PRESENTERS.map(p => ({ ...p, covers: G68_COVERS[p.name] || p.covers, href: p.href + "?grade=68" }));
 
 const G912Detail = ({ p, note }) => { const [open, setOpen] = React.useState(false); useLucide(); return (
   <div id={"sp-" + p.name.split(" ")[0].toLowerCase()} style={{ background: "var(--white)", border: "2px solid var(--ink)", borderRadius: 22, padding: "28px 26px", boxShadow: `5px 5px 0 var(--ink)`, marginTop: 24, scrollMarginTop: 150 }}>
