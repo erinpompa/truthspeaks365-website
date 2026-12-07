@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /scraps/
+
+Sitemap: https://truthspeaks365.com/sitemap.xml
